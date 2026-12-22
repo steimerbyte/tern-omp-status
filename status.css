@@ -1,0 +1,7 @@
+/* Keep the widget text right-aligned and the bar from shifting as counts change. */
+#widgetbar .wg[data-widget='omp-status/omp'] .wg-v {
+	text-align: right;
+	&::before {
+		content: '99 · 9999 t/s';
+	}
+}

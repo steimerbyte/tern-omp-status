@@ -1,0 +1,8 @@
+schema = 1
+id = "omp-status"
+name = "OMP Status"
+version = "0.1.0"
+description = "Aktive OMP-Sessions und Summe der Tokens/s in der Widget-Bar."
+icon = "app-omp"
+host = "host.luau"
+styles = ["status.css"]
