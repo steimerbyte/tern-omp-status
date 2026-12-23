@@ -54,3 +54,9 @@ used. `tern ctl widgets set` replaces the whole widget list.
 
 The agent directory comes from `PI_CODING_AGENT_DIR` when set, otherwise
 `$HOME/.omp/agent`.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
